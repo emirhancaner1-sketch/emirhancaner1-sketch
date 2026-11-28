@@ -15,7 +15,7 @@
 ### `01 // INTERACTIVE_TERMINAL`
 
 <div align="center">
-  <img src="https://github-readme-terminal.vercel.app/api?prompt=aren%40macbook-pro%20~%20%25&command=help&output=ARCHITECT%20%3A%20Aren%0AFOCUS%20%20%20%20%20%3A%20Backend%20Systems%2C%20Linux%20Infrastructure%20%26%20AI%20Automation%0ALANGUAGES%20%3A%20C%20%7C%20C%2B%2B%20%7C%20Python%20%7C%20Node.js%20%7C%20Java%20%7C%20Lua%20%7C%20Bash%20%7C%20HTML%2FCSS%0ASERVERS%20%20%20%3A%20Ubuntu%20VDS%20%7C%20Nginx%20%7C%20Squid%20Proxy%20%7C%20Cloudflare%20%7C%20GCP%0AENDPOINTS%20%3A%20arenclient.net%20%7C%20play.arenclient.net%20%7C%20locy.tr&theme=macos-dark&width=820" alt="MacBook Terminal" />
+  <img src="./terminal.svg" alt="MacBook Terminal" width="100%" />
 </div>
 
 ---
@@ -59,8 +59,7 @@
 ### `05 // TELEMETRY_&_METRICS`
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=emirhancaner1-sketch&show_icons=true&theme=radical&bg_color=090D16&title_color=00F7FF&icon_color=00F7FF&text_color=E2E8F0&border_color=1E293B" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emirhancaner1-sketch&layout=compact&theme=radical&bg_color=090D16&title_color=00F7FF&text_color=E2E8F0&border_color=1E293B" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=emirhancaner1-sketch&theme=radical&background=090D16&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&border=1E293B" />
 </div>
 
 <div align="center">
