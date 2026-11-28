@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000000" flood-opacity="0.85" />
+    </filter>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 12.5px; }
+      .t { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif; font-size: 12px; fill: #8E8E93; font-weight: 500; }
+      .w { fill: #F5F5F7; font-weight: 700; }
+      .g { fill: #32D74B; font-weight: 700; }
+      .c { fill: #64D2FF; font-weight: 700; }
+      .d { fill: #636366; }
+      .v { fill: #D1D1D6; }
+      .y { fill: #FFD60A; font-weight: 700; }
+      .cursor { fill: #E5E5EA; animation: blink 1.1s step-end infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <rect x="10" y="6" width="840" height="364" rx="11" fill="#050505" stroke="#262626" stroke-width="1.2" />
+    <path d="M10 17 C10 10.92 14.92 6 21 6 L839 6 C845.08 6 850 10.92 850 17 L850 36 L10 36 Z" fill="#161616" />
+    <line x1="10" y1="36" x2="850" y2="36" stroke="#262626" stroke-width="1" />
+
+    <circle cx="28" cy="21" r="5.8" fill="#FF5F56" />
+    <circle cx="48" cy="21" r="5.8" fill="#FFBD2E" />
+    <circle cx="68" cy="21" r="5.8" fill="#27C93F" />
+    <text x="430" y="25" text-anchor="middle" class="t">aren@macbook-pro — -zsh — 118×32</text>
+
+    <text x="24" y="60" class="m" xml:space="preserve"><tspan class="d">Last login: Sat Nov 28 20:16:12 on ttys002</tspan></text>
+    <text x="24" y="82" class="m" xml:space="preserve"><tspan class="g">aren@macbook-pro</tspan><tspan class="w">:</tspan><tspan class="c">~/infra</tspan><tspan class="w"> % </tspan><tspan class="w">neofetch --short &amp;&amp; systemctl status --brief</tspan></text>
+
+    <text x="24" y="112" class="m" xml:space="preserve"><tspan class="w">      /\        </tspan><tspan class="g">aren</tspan><tspan class="w">@</tspan><tspan class="g">arenclient.net</tspan></text>
+    <text x="24" y="131" class="m" xml:space="preserve"><tspan class="w">     /  \       </tspan><tspan class="d">---------------------------------------------</tspan></text>
+    <text x="24" y="150" class="m" xml:space="preserve"><tspan class="w">    / /\ \      </tspan><tspan class="c">OS</tspan><tspan class="w">: </tspan><tspan class="v">macOS Sequoia 15.1 / Ubuntu 24.04.1 LTS x86_64</tspan></text>
+    <text x="24" y="169" class="m" xml:space="preserve"><tspan class="w">   / /--\ \     </tspan><tspan class="c">Shell</tspan><tspan class="w">: </tspan><tspan class="v">zsh 5.9 | OpenCode Multi-LLM CLI (MCP)</tspan></text>
+    <text x="24" y="188" class="m" xml:space="preserve"><tspan class="w">  /_/    \_\    </tspan><tspan class="c">Languages</tspan><tspan class="w">: </tspan><tspan class="v">C, C++, Python, Node.js, Java 21, Lua, Bash</tspan></text>
+    <text x="24" y="207" class="m" xml:space="preserve"><tspan class="w">                </tspan><tspan class="c">Infra</tspan><tspan class="w">: </tspan><tspan class="v">Nginx, Systemd, Squid Proxy, Cloudflare, GCP</tspan></text>
+    <text x="24" y="226" class="m" xml:space="preserve"><tspan class="w">                </tspan><tspan class="c">Uptime</tspan><tspan class="w">: </tspan><tspan class="v">42 days, 18 hours, 41 mins (load: 0.18)</tspan></text>
+
+    <line x1="24" y1="244" x2="834" y2="244" stroke="#1F1F1F" stroke-width="1" />
+
+    <text x="24" y="266" class="m" xml:space="preserve"><tspan class="g">●</tspan><tspan class="w"> bytearchive.service </tspan><tspan class="d">-&gt;</tspan><tspan class="g"> active (running) </tspan><tspan class="d">[0.0.0.0:443]</tspan><tspan class="v">  arenclient.net | bytearchive.online</tspan></text>
+    <text x="24" y="286" class="m" xml:space="preserve"><tspan class="g">●</tspan><tspan class="w"> mcserver.service    </tspan><tspan class="d">-&gt;</tspan><tspan class="g"> active (running) </tspan><tspan class="d">[0.0.0.0:25565]</tspan><tspan class="v"> play.arenclient.net | armoriacraft.xyz</tspan></text>
+    <text x="24" y="306" class="m" xml:space="preserve"><tspan class="g">●</tspan><tspan class="w"> squid.service       </tspan><tspan class="d">-&gt;</tspan><tspan class="g"> active (running) </tspan><tspan class="d">[0.0.0.0:3128]</tspan><tspan class="v">  HTTP/HTTPS Tunnel (Header-Strip)</tspan></text>
+    <text x="24" y="326" class="m" xml:space="preserve"><tspan class="y">●</tspan><tspan class="w"> mcp-bridge.daemon   </tspan><tspan class="d">-&gt;</tspan><tspan class="y"> listening (idle) </tspan><tspan class="d">[127.0.0.1:47821]</tspan><tspan class="v"> Mineflayer + Roblox Studio API</tspan></text>
+
+    <text x="24" y="354" class="m" xml:space="preserve"><tspan class="g">aren@macbook-pro</tspan><tspan class="w">:</tspan><tspan class="c">~/infra</tspan><tspan class="w"> % </tspan></text>
+    <rect x="236" y="342" width="7.5" height="15" class="cursor" />
+  </g>
+</svg>
