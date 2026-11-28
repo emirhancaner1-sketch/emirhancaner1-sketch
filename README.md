@@ -1,61 +1,32 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Selam%2C+Ben+Emirhan+%F0%9F%91%8B;Full-Stack+Python+%26+Node.js+Geli%C5%9Ftirici;Linux+VDS+%26+Sunucu+Y%C3%B6neticisi;Minecraft+Bot+%26+Oyun+Otomasyonlar%C4%B1" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:1E1B4B,100:00F7FF&height=210&section=header&text=AREN&fontSize=75&fontColor=00F7FF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Architect%20%7C%20Systems%20%26%20Infrastructure%20Engineer&descAlignY=62&descSize=18" width="100%" />
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Konum-%C4%B0stanbul%2C%20T%C3%BCrkiye-E30A17?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Odak-Backend%20%26%20Otomasyon-0D1117?style=for-the-badge&logo=githubactions&logoColor=00F7FF" />
-  <a href="https://arenclient.net"><img src="https://img.shields.io/badge/Web-arenclient.net-1E90FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2400&pause=800&color=00F7FF&center=true&vCenter=true&width=750&lines=%3E_root%40arenclient%3A~%23+C+%2F+C%2B%2B+%2F+Python+%2F+Node.js+%2F+Java+%2F+Lua;%3E_root%40arenclient%3A~%23+Linux+VDS%2C+Nginx+Reverse+Proxy+%26+Security+Ops;%3E_root%40arenclient%3A~%23+Minecraft+1.21%2B+Networks+%26+Autonomous+Clients;%3E_root%40arenclient%3A~%23+Multi-LLM+CLI+Orchestration+%26+MCP+Architectures" alt="Terminal Typing" />
+</p>
+
+<p align="center">
+  <a href="https://arenclient.net"><img src="https://img.shields.io/badge/WEB-ARENCLIENT.NET-090D16?style=for-the-badge&logo=vercel&logoColor=00F7FF" /></a>
+  <a href="https://locy.tr"><img src="https://img.shields.io/badge/NODE-LOCY.TR-090D16?style=for-the-badge&logo=cloudflare&logoColor=00F7FF" /></a>
+  <img src="https://img.shields.io/badge/MC-PLAY.ARENCLIENT.NET-090D16?style=for-the-badge&logo=minecraft&logoColor=00FF88" />
+  <img src="https://img.shields.io/badge/BASE-ISTANBUL%2C%20TR-090D16?style=for-the-badge&logo=gnubash&logoColor=00F7FF" />
 </p>
 
 ---
 
-### 👨‍💻 Hakkımda & Neler Yapıyorum?
-- 🌐 **Web & Backend Geliştirme:** Python (Flask) ve Node.js ile yüksek hızlı web uygulamaları, dosya barındırma sistemleri ve ödeme webhook entegrasyonları geliştiriyorum.
-- 🖥️ **Linux VDS & Ağ Yönetimi:** Ubuntu sunucular üzerinde Nginx, SSL, Squid Proxy, systemd servisleri ve güvenlik yapılandırmaları kurup yönetiyorum.
-- 🎮 **Minecraft & Oyun Sistemleri:** Paper 1.21 sunucu mimarileri, özel eklentiler (Plugin), Mineflayer tabanlı otonom oyun botları ve Roblox Studio köprü araçları geliştiriyorum.
-- 🤖 **Yapay Zeka & CLI Otomasyonu:** Çoklu LLM ajanları (Gemini, DeepSeek, Claude) ve MCP sunucuları ile terminal tabanlı otonom geliştirme ortamları kuruyorum.
+### `01 // SYSTEM_MANIFEST`
 
----
-
-### 🛠️ Kullandığım Diller & Teknolojiler
-
-**Programlama Dilleri**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
-
-**Framework, Sunucu & Altyapı**
-<p>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu_Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
----
-
-### 🚀 Öne Çıkan Projelerim
-| Proje | Açıklama | Teknoloji |
-| :--- | :--- | :--- |
-| **📦 ByteArchive** | Yüksek hızlı kişisel bulut ve dosya barındırma platformu (`arenclient.net`) | `Python` `Flask` `Nginx` `Linux` |
-| **⚔️ ArenClient MC** | Özel eklentili ve bot korumalı 1.21+ Minecraft SMP & Arena PvP ağı | `Java` `PaperMC` `Ubuntu VDS` |
-| **🤖 MC Autonomous Bot** | Proxy destekli, otomatik giriş yapan ve koruma/savaş özellikli oyun botu | `Node.js` `Mineflayer` `MCP` |
-| **🧱 Roblox AI Bridge** | Yapay zeka ajanlarının doğrudan Roblox Studio içinde harita/kod yazmasını sağlayan köprü | `Node.js` `Lua` `HTTP API` |
-
----
-
-### 📊 GitHub İstatistikleri
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KULLANICI_ADIN&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KULLANICI_ADIN&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
+```yaml
+architect: "Aren"
+focus: "Backend Architecture, Systems Programming, Linux Infrastructure & AI Automation"
+languages:
+  low_level: ["C", "C++"]
+  backend_scripting: ["Python", "JavaScript (Node.js)", "Java", "Lua", "Bash"]
+  frontend: ["HTML5", "CSS3"]
+infrastructure:
+  os_servers: ["Ubuntu Linux VDS", "Windows Server", "Nginx", "Systemd", "cPanel"]
+  networking: ["Squid HTTP/HTTPS Proxy", "Cloudflare DNS/WAF", "GCP", "Let's Encrypt SSL"]
+live_endpoints:
+  web_platforms: ["arenclient.net", "locy.tr", "bytearchive.online", "armoriacraft.xyz"]
+  game_networks: ["play.arenclient.net (PaperMC 1.21.11 SMP & Arena PvP)"]
