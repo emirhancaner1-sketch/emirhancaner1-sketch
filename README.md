@@ -37,7 +37,7 @@
 | **`arenclient.net`** | ByteArchive Bulut ve Web Platformu | `Python` `Flask` `Nginx` `Gunicorn` `SSL` |
 | **`play.arenclient.net`** | ArenClient 1.21.11 SMP ve Arena PvP Ağı | `Java 21` `PaperMC` `ViaVersion` `Systemd` |
 | **`bytearchive.online`** | Dosya Depolama ve Arşiv Sunucusu | `Flask` `Nginx` `Reverse Proxy` |
-| **`armoriacraft.xyz`** | Minecraft Sunucu Ağı ve Web Portalı | `PaperMC` `Nginx` `Shopier Webhook` |
+| **`play.arenclient.net`** | Minecraft Sunucu Ağı ve Web Portalı | `PaperMC` `Nginx` `Shopier Webhook` |
 | **`Squid Proxy Sunucusu`** | 7/24 Kimlik Doğrulamalı HTTP/HTTPS Tüneli | `Ubuntu VDS` `Squid` `Header Gizleme` |
 
 ---
