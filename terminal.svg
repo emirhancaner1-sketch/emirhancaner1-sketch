@@ -1,5 +1,59 @@
-### `01 // INTERACTIVE_TERMINAL`
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000000" flood-opacity="0.85" />
+    </filter>
+    <style>
+      .m { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Monaco, 'Courier New', monospace; font-size: 12.5px; }
+      .t { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif; font-size: 12px; fill: #8E8E93; font-weight: 500; }
+      .w { fill: #F5F5F7; font-weight: 700; }
+      .g { fill: #32D74B; font-weight: 700; }
+      .c { fill: #64D2FF; font-weight: 700; }
+      .d { fill: #636366; }
+      .v { fill: #D1D1D6; }
+      .y { fill: #FFD60A; font-weight: 700; }
+      .cursor { fill: #E5E5EA; animation: blink 1.1s step-end infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    </style>
+  </defs>
 
-<div align="center">
-  <img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22860%22%20height%3D%22370%22%20viewBox%3D%220%200%20860%20370%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23090C15%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F172A%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22bar%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%220%25%22%20y2%3D%22100%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231E293B%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230F172A%22%2F%3E%3C%2FlinearGradient%3E%3Cfilter%20id%3D%22shadow%22%20x%3D%22-5%25%22%20y%3D%22-5%25%22%20width%3D%22110%25%22%20height%3D%22110%25%22%3E%3CfeDropShadow%20dx%3D%220%22%20dy%3D%2210%22%20stdDeviation%3D%2210%22%20flood-color%3D%22%23000000%22%20flood-opacity%3D%220.65%22%2F%3E%3C%2Ffilter%3E%3Cstyle%3E.m%7Bfont-family%3A'JetBrains%20Mono'%2C'SF%20Mono'%2CMenlo%2Cmonospace%3Bfont-size%3A12.8px%7D.t%7Bfont-family%3A-apple-system%2CBlinkMacSystemFont%2C'Segoe%20UI'%2Csans-serif%3Bfont-size%3A12px%3Bfill%3A%2394A3B8%3Bfont-weight%3A600%7D.p%7Bfill%3A%2300F7FF%3Bfont-weight%3A700%7D.d%7Bfill%3A%2364748B%7D.c%7Bfill%3A%23F8FAFC%3Bfont-weight%3A700%7D.k%7Bfill%3A%2338BDF8%3Bfont-weight%3A700%7D.v%7Bfill%3A%23CBD5E1%7D.g%7Bfill%3A%2300FF88%3Bfont-weight%3A700%7D.y%7Bfill%3A%23FACC15%3Bfont-weight%3A700%7D.a%7Bfill%3A%2300F7FF%3Bfont-weight%3A700%7D%3C%2Fstyle%3E%3C%2Fdefs%3E%3Cg%20filter%3D%22url(%23shadow)%22%3E%3Crect%20x%3D%2210%22%20y%3D%226%22%20width%3D%22840%22%20height%3D%22354%22%20rx%3D%2212%22%20fill%3D%22url(%23bg)%22%20stroke%3D%22%23334155%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M10%2018%20C10%2011.37%2015.37%206%2022%206%20L838%206%20C844.63%206%20850%2011.37%20850%2018%20L850%2038%20L10%2038%20Z%22%20fill%3D%22url(%23bar)%22%2F%3E%3Cline%20x1%3D%2210%22%20y1%3D%2238%22%20x2%3D%22850%22%20y2%3D%2238%22%20stroke%3D%22%231E293B%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2222%22%20r%3D%225.8%22%20fill%3D%22%23FF5F56%22%2F%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2222%22%20r%3D%225.8%22%20fill%3D%22%23FFBD2E%22%2F%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%2222%22%20r%3D%225.8%22%20fill%3D%22%2327C93F%22%2F%3E%3Ctext%20x%3D%22430%22%20y%3D%2226%22%20text-anchor%3D%22middle%22%20class%3D%22t%22%3Earen%40macbook-pro%20%E2%80%94%20ssh%20my-server%20%E2%80%94%20zsh%20120%C3%9734%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%2262%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22d%22%3ELast%20login%3A%20Sat%20Nov%2028%2020%3A15%3A04%20on%20ttys001%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%2284%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22p%22%3Earen%40macbook-pro%3C%2Ftspan%3E%3Ctspan%20class%3D%22d%22%3E%3A%3C%2Ftspan%3E%3Ctspan%20class%3D%22k%22%3E~%2Fprojects%3C%2Fspan%3E%3Ctspan%20class%3D%22p%22%3E%20%25%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22c%22%3E.%2Farenctl%20status%20--all%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%22114%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22a%22%3E%20%20%20%20%20%2F%5C%20%20%20%20%20%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22k%22%3EUSER%20%20%20%20%20%20%3A%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22v%22%3Earen%40arenclient.net%20(Systems%20%26amp%3B%20Backend%20Architect)%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%22134%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22a%22%3E%20%20%20%20%2F%20%20%5C%20%20%20%20%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22k%22%3EOS%20%2F%20HOST%20%3A%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22v%22%3EmacOS%20Sequoia%20%2B%20Ubuntu%2024.04%20LTS%20VDS%20(x86_64)%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%22154%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22a%22%3E%20%20%20%2F%20%2F%5C%20%5C%20%20%20%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22k%22%3ESTACK%20%20%20%20%20%3A%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22v%22%3EC%20%7C%20C%2B%2B%20%7C%20Python%20%7C%20Node.js%20%7C%20Java%2021%20%7C%20Lua%20%7C%20Bash%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%22174%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22a%22%3E%20%20%2F%20%2F--%5C%20%5C%20%20%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22k%22%3EINFRA%20%20%20%20%20%3A%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22v%22%3ENginx%20%7C%20Systemd%20%7C%20Squid%20Proxy%20%7C%20Cloudflare%20%7C%20GCP%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%22194%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22a%22%3E%20%2F_%2F%20%20%20%20%5C_%5C%20%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22k%22%3EUPTIME%20%20%20%20%3A%20%3C%2Ftspan%3E%3Ctspan%20class%3D%22v%22%3E42d%2018h%2039m%20%7C%20Load%3A%200.24%2C%200.19%2C%200.15%3C%2Ftspan%3E%3C%2Ftext%3E%3Cline%20x1%3D%2226%22%20y1%3D%22212%22%20x2%3D%22830%22%20y2%3D%22212%22%20stroke%3D%22%231E293B%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%2C4%22%2F%3E%3Ctext%20x%3D%2226%22%20y%3D%22234%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22g%22%3E%E2%97%8F%20bytearchive.service%3C%2Fspan%3E%3Ctspan%20class%3D%22v%22%3E%20%20active%20(running)%20%20%20%3A443%20-%3E%20arenclient.net%20%7C%20locy.tr%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%22254%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22g%22%3E%E2%97%8F%20mcserver.service%20%20%20%3C%2Fspan%3E%3Ctspan%20class%3D%22v%22%3E%20%20active%20(running)%20%20%20%3A25565%20-%3E%20play.arenclient.net%20(1.21.11)%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%22274%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22g%22%3E%E2%97%8F%20squid-proxy.service%3C%2Fspan%3E%3Ctspan%20class%3D%22v%22%3E%20%20active%20(running)%20%20%20%3A3128%20-%3E%20HTTP%2FHTTPS%20Anonymous%20Tunnel%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%22294%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22y%22%3E%E2%97%8F%20ai-mcp-orchestrator%3C%2Fspan%3E%3Ctspan%20class%3D%22v%22%3E%20%20listening%20(idle)%20%20%20%3A47821%20-%3E%20Mineflayer%20%2B%20Roblox%20Bridge%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2226%22%20y%3D%22332%22%20class%3D%22m%22%3E%3Ctspan%20class%3D%22p%22%3Earen%40macbook-pro%3C%2Ftspan%3E%3Ctspan%20class%3D%22d%22%3E%3A%3C%2Ftspan%3E%3Ctspan%20class%3D%22k%22%3E~%2Fprojects%3C%2Fspan%3E%3Ctspan%20class%3D%22p%22%3E%20%25%20%3C%2Ftspan%3E%3C%2Ftext%3E%3Crect%20x%3D%22258%22%20y%3D%22319%22%20width%3D%228%22%20height%3D%2215%22%20fill%3D%22%2300F7FF%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" alt="MacBook Pro Terminal" width="100%" />
-</div>
+  <g filter="url(#shadow)">
+    
+    <rect x="10" y="6" width="840" height="364" rx="11" fill="#050505" stroke="#262626" stroke-width="1.2" />
+
+    
+    <path d="M10 17 C10 10.92 14.92 6 21 6 L839 6 C845.08 6 850 10.92 850 17 L850 36 L10 36 Z" fill="#161616" />
+    <line x1="10" y1="36" x2="850" y2="36" stroke="#262626" stroke-width="1" />
+
+    
+    <circle cx="28" cy="21" r="5.8" fill="#FF5F56" />
+    <circle cx="48" cy="21" r="5.8" fill="#FFBD2E" />
+    <circle cx="68" cy="21" r="5.8" fill="#27C93F" />
+    <text x="430" y="25" text-anchor="middle" class="t">aren@macbook-pro — -zsh — 118×32</text>
+
+    
+    <text x="24" y="60" class="m" xml:space="preserve"><tspan class="d">Last login: Sat Nov 28 20:16:12 on ttys002</tspan></text>
+    <text x="24" y="82" class="m" xml:space="preserve"><tspan class="g">aren@macbook-pro</tspan><tspan class="w">:</tspan><tspan class="c">~/infra</tspan><tspan class="w"> % </tspan><tspan class="w">neofetch --short &amp;&amp; systemctl status --brief</tspan></text>
+
+    
+    <text x="24" y="112" class="m" xml:space="preserve"><tspan class="w">      /\        </tspan><tspan class="g">aren</tspan><tspan class="w">@</tspan><tspan class="g">arenclient.net</tspan></text>
+    <text x="24" y="131" class="m" xml:space="preserve"><tspan class="w">     /  \       </tspan><tspan class="d">---------------------------------------------</tspan></text>
+    <text x="24" y="150" class="m" xml:space="preserve"><tspan class="w">    / /\ \      </tspan><tspan class="c">OS</tspan><tspan class="w">: </tspan><tspan class="v">macOS Sequoia 15.1 / Ubuntu 24.04.1 LTS x86_64</tspan></text>
+    <text x="24" y="169" class="m" xml:space="preserve"><tspan class="w">   / /--\ \     </tspan><tspan class="c">Shell</tspan><tspan class="w">: </tspan><tspan class="v">zsh 5.9 | OpenCode Multi-LLM CLI (MCP)</tspan></text>
+    <text x="24" y="188" class="m" xml:space="preserve"><tspan class="w">  /_/    \_\    </tspan><tspan class="c">Languages</tspan><tspan class="w">: </tspan><tspan class="v">C, C++, Python, Node.js, Java 21, Lua, Bash</tspan></text>
+    <text x="24" y="207" class="m" xml:space="preserve"><tspan class="w">                </tspan><tspan class="c">Infra</tspan><tspan class="w">: </tspan><tspan class="v">Nginx, Systemd, Squid Proxy, Cloudflare, GCP</tspan></text>
+    <text x="24" y="226" class="m" xml:space="preserve"><tspan class="w">                </tspan><tspan class="c">Uptime</tspan><tspan class="w">: </tspan><tspan class="v">42 days, 18 hours, 41 mins (load: 0.18)</tspan></text>
+
+    <line x1="24" y1="244" x2="834" y2="244" stroke="#1F1F1F" stroke-width="1" />
+
+    
+    <text x="24" y="266" class="m" xml:space="preserve"><tspan class="g">●</tspan><tspan class="w"> bytearchive.service </tspan><tspan class="d">-&gt;</tspan><tspan class="g"> active (running) </tspan><tspan class="d">[0.0.0.0:443]</tspan><tspan class="v">  arenclient.net | bytearchive.online</tspan></text>
+    <text x="24" y="286" class="m" xml:space="preserve"><tspan class="g">●</tspan><tspan class="w"> mcserver.service    </tspan><tspan class="d">-&gt;</tspan><tspan class="g"> active (running) </tspan><tspan class="d">[0.0.0.0:25565]</tspan><tspan class="v"> play.arenclient.net | armoriacraft.xyz</tspan></text>
+    <text x="24" y="306" class="m" xml:space="preserve"><tspan class="g">●</tspan><tspan class="w"> squid.service       </tspan><tspan class="d">-&gt;</tspan><tspan class="g"> active (running) </tspan><tspan class="d">[0.0.0.0:3128]</tspan><tspan class="v">  HTTP/HTTPS Tunnel (Header-Strip)</tspan></text>
+    <text x="24" y="326" class="m" xml:space="preserve"><tspan class="y">●</tspan><tspan class="w"> mcp-bridge.daemon   </tspan><tspan class="d">-&gt;</tspan><tspan class="y"> listening (idle) </tspan><tspan class="d">[127.0.0.1:47821]</tspan><tspan class="v"> Mineflayer + Roblox Studio API</tspan></text>
+
+    
+    <text x="24" y="354" class="m" xml:space="preserve"><tspan class="g">aren@macbook-pro</tspan><tspan class="w">:</tspan><tspan class="c">~/infra</tspan><tspan class="w"> % </tspan></text>
+    <rect x="236" y="342" width="7.5" height="15" class="cursor" />
+  </g>
+</svg>
