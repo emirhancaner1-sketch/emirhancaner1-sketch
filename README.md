@@ -15,7 +15,7 @@
 ### `01 // INTERACTIVE_TERMINAL`
 
 <div align="center">
-  <img src="./terminal.svg" alt="MacBook Pro Terminal" width="100%" />
+  <img src="./terminal.svg?v=2" alt="MacBook Pro Terminal" width="100%" />
 </div>
 
 ---
