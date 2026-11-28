@@ -12,7 +12,15 @@
 
 ---
 
-### `01 // LANGUAGES_&_TECH_MATRIX`
+### `01 // INTERACTIVE_TERMINAL`
+
+<div align="center">
+  <img src="https://github-readme-terminal.vercel.app/api?prompt=aren%40macbook-pro%20~%20%25&command=help&output=ARCHITECT%20%3A%20Aren%0AFOCUS%20%20%20%20%20%3A%20Backend%20Systems%2C%20Linux%20Infrastructure%20%26%20AI%20Automation%0ALANGUAGES%20%3A%20C%20%7C%20C%2B%2B%20%7C%20Python%20%7C%20Node.js%20%7C%20Java%20%7C%20Lua%20%7C%20Bash%20%7C%20HTML%2FCSS%0ASERVERS%20%20%20%3A%20Ubuntu%20VDS%20%7C%20Nginx%20%7C%20Squid%20Proxy%20%7C%20Cloudflare%20%7C%20GCP%0AENDPOINTS%20%3A%20arenclient.net%20%7C%20play.arenclient.net%20%7C%20locy.tr&theme=macos-dark&width=820" alt="MacBook Terminal" />
+</div>
+
+---
+
+### `02 // LANGUAGES_&_TECH_MATRIX`
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,py,js,nodejs,java,lua,bash,html,css&perline=10&theme=dark" />
@@ -22,18 +30,39 @@
 
 ---
 
-### `02 // SYSTEM_MANIFEST`
+### `03 // ACTIVE_SERVERS_&_INFRASTRUCTURE`
 
-```yaml
-architect: "Aren"
-focus: "Backend Architecture, Systems Programming, Linux Infrastructure & AI Automation"
-languages:
-  low_level: ["C", "C++"]
-  backend_scripting: ["Python", "JavaScript (Node.js)", "Java", "Lua", "Bash"]
-  frontend: ["HTML5", "CSS3"]
-infrastructure:
-  os_servers: ["Ubuntu Linux VDS", "Windows Server", "Nginx", "Systemd", "cPanel"]
-  networking: ["Squid HTTP/HTTPS Proxy", "Cloudflare DNS/WAF", "GCP", "Let's Encrypt SSL"]
-live_endpoints:
-  web_platforms: ["arenclient.net", "locy.tr", "bytearchive.online", "armoriacraft.xyz"]
-  game_networks: ["play.arenclient.net (PaperMC 1.21.11 SMP & Arena PvP)"]
+| Node / Domain | Service Type | Infrastructure & Stack |
+| :--- | :--- | :--- |
+| **`arenclient.net`** | ByteArchive Cloud & Web Platform | `Python` `Flask` `Nginx` `Gunicorn` `SSL` |
+| **`play.arenclient.net`** | ArenClient 1.21.11 SMP & Arena PvP Network | `Java 21` `PaperMC` `ViaVersion` `Systemd` |
+| **`locy.tr`** | Web Application & API Endpoint | `Python` `Linux VDS` `Cloudflare` |
+| **`bytearchive.online`** | File Storage & Archive Mirror | `Flask` `Nginx` `Reverse Proxy` |
+| **`armoriacraft.xyz`** | Minecraft Network & Web Portal | `PaperMC` `Nginx` `Shopier Webhook` |
+| **`Squid Proxy Node`** | 24/7 Authenticated HTTP/HTTPS Tunnel | `Ubuntu VDS` `Squid` `Header Stripping` |
+
+---
+
+### `04 // DEPLOYED_PROJECTS_&_TOOLS`
+
+| Project | Technical Architecture & Capabilities | Stack |
+| :--- | :--- | :--- |
+| **ByteArchive** | ProxyFix ve hız limitli (Rate-Limiter), otomatik Shopier ödeme webhook entegrasyonlu yüksek hızlı dosya barındırma sistemi | `Python` `Flask` `Nginx` |
+| **ArenClient MC Network** | Özel Java eklentileri (MetinTas vb.), flood/bot koruması, NPC eşleştirme ve Arena PvP/Combo modlarına sahip çoklu sunucu ağı | `Java` `PaperMC` `Bash` |
+| **Autonomous MC Client** | HTTP CONNECT proxy tünelli, otomatik `/register` & `/login` çözümleyici ve PvP/Guard algoritmalı otonom Minecraft botu | `Node.js` `Mineflayer` `MCP` |
+| **Roblox Studio AI Bridge** | Yapay zeka ajanlarının yerel HTTP API üzerinden Roblox Studio sahnesini ve scriptlerini canlı yönetmesini sağlayan köprü | `Node.js` `Lua` `REST API` |
+| **Multi-LLM CLI Orchestrator** | Gemini, DeepSeek ve Claude API'lerini tek terminalde birleştirip SSH üzerinden VDS ve oyun sunucularını yöneten otonom sistem | `OpenCode` `MCP` `SSH` |
+| **Android Emulation & Tools** | Winlator/BannerHub DXVK-Box64 performans optimizasyonları, özel kontrol arayüzleri ve hafif medya işleme araçları | `C/C++` `Android` `DXVK` |
+
+---
+
+### `05 // TELEMETRY_&_METRICS`
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=emirhancaner1-sketch&show_icons=true&theme=radical&bg_color=090D16&title_color=00F7FF&icon_color=00F7FF&text_color=E2E8F0&border_color=1E293B" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emirhancaner1-sketch&layout=compact&theme=radical&bg_color=090D16&title_color=00F7FF&text_color=E2E8F0&border_color=1E293B" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=emirhancaner1-sketch&bg_color=090D16&color=00F7FF&line=00F7FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+</div>
