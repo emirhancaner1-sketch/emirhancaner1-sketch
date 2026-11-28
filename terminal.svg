@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="header" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1F2937" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, monospace; font-size: 13.5px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; fill: #9CA3AF; font-weight: 600; }
+      .prompt { fill: #00F7FF; font-weight: 700; }
+      .cmd { fill: #F8FAFC; font-weight: 700; }
+      .key { fill: #38BDF8; font-weight: 700; }
+      .val { fill: #E2E8F0; }
+      .ok { fill: #00FF88; font-weight: 700; }
+      .cursor { fill: #00F7FF; animation: blink 1s step-end infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  
+  <rect x="2" y="2" width="836" height="266" rx="12" fill="url(#bg)" stroke="#1E293B" stroke-width="2" />
+  
+  
+  <path d="M2 14 C2 7.37 7.37 2 14 2 L826 2 C832.63 2 838 7.37 838 14 L838 36 L2 36 Z" fill="url(#header)" />
+  <line x1="2" y1="36" x2="838" y2="36" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <circle cx="22" cy="19" r="6" fill="#FF5F56" />
+  <circle cx="42" cy="19" r="6" fill="#FFBD2E" />
+  <circle cx="62" cy="19" r="6" fill="#27C93F" />
+  <text x="420" y="23" text-anchor="middle" class="title">aren@macbook-pro — -zsh — 110×28</text>
+
+  
+  <text x="22" y="66" class="mono">
+    <tspan class="prompt">aren@macbook-pro ~ % </tspan>
+    <tspan class="cmd">help</tspan>
+  </text>
+
+  <text x="22" y="96" class="mono">
+    <tspan class="key">ARCHITECT  :</tspan>
+    <tspan class="val"> Aren // Full-Stack &amp; Infrastructure Engineer</tspan>
+  </text>
+  <text x="22" y="120" class="mono">
+    <tspan class="key">LANGUAGES  :</tspan>
+    <tspan class="val"> C, C++, Python, JavaScript (Node.js), Java, Lua, Bash, HTML/CSS</tspan>
+  </text>
+  <text x="22" y="144" class="mono">
+    <tspan class="key">SYSTEMS    :</tspan>
+    <tspan class="val"> Ubuntu VDS, Nginx Reverse Proxy, Squid Proxy, Cloudflare, GCP</tspan>
+  </text>
+  <text x="22" y="168" class="mono">
+    <tspan class="key">PLATFORMS  :</tspan>
+    <tspan class="val"> arenclient.net | play.arenclient.net | locy.tr | bytearchive.online</tspan>
+  </text>
+  <text x="22" y="192" class="mono">
+    <tspan class="key">STATUS     :</tspan>
+    <tspan class="ok"> [ONLINE]</tspan>
+    <tspan class="val"> All Production Nodes &amp; Multi-LLM CLI Agents Operational</tspan>
+  </text>
+
+  <text x="22" y="232" class="mono">
+    <tspan class="prompt">aren@macbook-pro ~ % </tspan>
+  </text>
+  <rect x="200" y="219" width="8" height="16" class="cursor" />
+</svg>
